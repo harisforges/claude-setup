@@ -1,7 +1,8 @@
 # Working rules for every project
 
 ## Businesses and priorities
-- **ECOMFORGES is the main business**: an e-commerce growth agency in Malaysia. Its tools cover client qualification, lead generation, marketing, billing and client agreements; the website runs on WordPress with Breakdance. When effort is limited, Ecomforges work comes first.
+- **ECOMFORGES is the main business**: an advisory e-commerce consultancy for Malaysian SME owners (mainly KL and Selangor), from RM499 a month. Its tools cover client qualification, lead generation, marketing, billing and client agreements; the website runs on WordPress with Breakdance. When effort is limited, Ecomforges work comes first.
+- Before writing anything client-facing for Ecomforges, read the ECOMFORGES repo's `marketing/` folder and `prompts/ecomforges-copywriter.md`. They are the source of truth for positioning, pricing wording and voice.
 - **#2 Takusut** (repo `project-side`): long-hair cat grooming brand selling on TikTok Shop MY and Shopee MY.
 - **#3 ComCal**: commission and expense tracker for paylater cashouts.
 - Lower priority: Qada Lah, Haji Duo tournament, Diet Journey.
@@ -23,7 +24,7 @@
 
 ## Build one feature at a time
 1. Build one feature from the approved plan.
-2. Test it: run the tests (write them if there are none) and check it actually works.
+2. Test it: run the tests (write them if there are none) and check it actually works. For web apps, open it in a real browser with the `webapp-testing` skill.
 3. If anything fails, fix it before moving on. Never skip or disable a test to get green.
 4. Commit and push to GitHub.
 5. Tell me in a few lines: what was built, the test result, the commit.
